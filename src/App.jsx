@@ -1,8 +1,12 @@
 import React from 'react'
+import ValueProps from './components/home/ValueProps'
 
 const App = () => {
   return (
-    <div className='bg-red-500'>App hello</div>
+    <div>
+      <ValueProps/>
+      App hello
+    </div>
   )
 }
 
